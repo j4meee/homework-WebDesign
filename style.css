@@ -1,0 +1,11 @@
+table {
+    border-collapse: collapse;
+}
+
+.firstRow {
+    background-color:lightgray;
+}
+
+td {
+    width: 200px;
+}

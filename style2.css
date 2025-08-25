@@ -1,0 +1,24 @@
+table {
+    border-collapse: collapse;
+}
+
+td {
+    width: 500px;
+    text-align: center;
+}
+
+.firstRow {
+    background-color:palegreen;
+}
+
+.secondRow {
+    background-color:skyblue;
+}
+
+.thirdRow {
+    height: 60px;
+}
+
+.holiday {
+    color: red;
+}
